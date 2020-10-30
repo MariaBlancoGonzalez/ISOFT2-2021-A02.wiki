@@ -3,7 +3,7 @@
 __First meeting:__ First contact, we got to know each other, structured the work and started to schedule the following steps. We think that to start the project it is necessary to make the use case diagram.
 Members in the meeting: 
    * María Blanco González - Mohíno
-   * Mario Martin 
+   * Mario Martin Alonso
    * Adrián Ruiz Esteban
    * Celia Diaz Fernández
    * María Jesús Dueñas Recuero
@@ -16,7 +16,7 @@ __Second meeting:__ We divided into two groups to make the use case diagram. Eac
 Once the diagram was made, we thought that in the next meeting we could plan the project.
 Members in the meeting: 
    * María Blanco González - Mohíno
-   * Mario Martin 
+   * Mario Martin Alonso
    * Adrián Ruiz Esteban
    * Celia Diaz Fernández
    * María Jesús Dueñas Recuero
@@ -26,7 +26,7 @@ __Third meeting:__
    
 Members in the meeting: 
    * María Blanco González - Mohíno
-   * Mario Martin 
+   * Mario Martin Alonso
    * Adrián Ruiz Esteban
    * Celia Diaz Fernández
    * María Jesús Dueñas Recuero
