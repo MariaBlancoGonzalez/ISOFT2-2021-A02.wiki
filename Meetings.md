@@ -20,4 +20,12 @@ Members in the meeting:
    * Adrián Ruiz Esteban
    * Celia Diaz Fernández
    * María Jesús Dueñas Recuero
+
+## DATE: 30/10/2020 
    
+Members in the meeting: 
+   * María Blanco González - Mohíno
+   * Mario Martin 
+   * Adrián Ruiz Esteban
+   * Celia Diaz Fernández
+   * María Jesús Dueñas Recuero
