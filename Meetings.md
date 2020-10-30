@@ -7,7 +7,7 @@ Members in the meeting:
    * Adrián Ruiz Esteban
    * Celia Diaz Fernández
    * María Jesús Dueñas Recuero
-   * Gökay iseri 
+   * Gökay Yseri 
 
 
 ## DATE: 23/10/2020 1h 56min
