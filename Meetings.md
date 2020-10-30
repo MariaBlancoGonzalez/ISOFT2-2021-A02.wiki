@@ -21,7 +21,7 @@ Members in the meeting:
    * Celia Diaz Fernández
    * María Jesús Dueñas Recuero
 
-## DATE: 30/10/2020 
+## DATE: 30/10/2020  2h 10min
 __Third meeting:__
    
 Members in the meeting: 
