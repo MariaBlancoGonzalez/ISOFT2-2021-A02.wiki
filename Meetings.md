@@ -23,7 +23,7 @@ Members in the meeting:
 
 ## DATE: 30/10/2020  2h 10min
 __Third meeting:__
-   
+The textual analysis was carried out, as well as, the requirements capture and the generic use case diagram of the project.
 Members in the meeting: 
    * María Blanco González - Mohíno
    * Mario Martin Alonso
