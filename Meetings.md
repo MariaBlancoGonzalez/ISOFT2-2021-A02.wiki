@@ -43,6 +43,10 @@ After this, we did a Gannt diagram representing the superposition of each of the
 Each one of the couples are going to repart the hours of work in the way that suits them best each week, according with the organization stablished before.
 Also, we decided to stablish saturdays as the day of the team meeting to get us up to date.
 
+Notes:
+María didn't agree the way the costs where approached, she though that the cost must be distributed depending on each RADIT phase, not generally depending on each iteration as we've done. So this may be consulted later. 
+
+ que haber un coste por hora pero en las fases raddit
 Members who attended the meeting: 
    * María Blanco González - Mohíno
    * Mario Martin Alonso
