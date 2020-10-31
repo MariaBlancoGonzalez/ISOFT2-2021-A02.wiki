@@ -7,7 +7,7 @@ Members in the meeting:
    * Adrián Ruiz Esteban
    * Celia Diaz Fernández
    * María Jesús Dueñas Recuero
-   * Gökay Yseri 
+   * Gökay Iseri 
 
 
 ## DATE: 23/10/2020 1h 56min
@@ -23,8 +23,27 @@ Members in the meeting:
 
 ## DATE: 30/10/2020  2h 10min
 __Third meeting:__
-The textual analysis was carried out, as well as, the requirements capture and the generic use case diagram of the project.
-Members in the meeting: 
+Our goals in this reunion were to correct the requirements and the general use cases diagram. 
+The meeting started at 22:30 and at 23:13 we finished the textual analysis.  Then, at 23:15 we started the requirement diagram and the general use cases diagram, which where finished at 23:45.
+At 0:12 we finished the meeting after linking each one of the use cases with the requirements. 
+
+Members who attended the meeting: 
+   * María Blanco González - Mohíno
+   * Mario Martin Alonso
+   * Adrián Ruiz Esteban
+   * Celia Diaz Fernández
+   * María Jesús Dueñas Recuero
+
+## DATE: 31/10/2020  2h 30min
+__Forth meeting:__
+In this reunion we wanted to finish all the planification part, so we started with the iterations using excel so we could have a more visual reference. 
+We decided to stablish different ways to organise the work because, at this point, we haven't had clear anything about the implication of one of the participats of the group. The one we're going to apply by now is to work in couples and be rotating,and the other one is including a group of 3 people (In case all the participants of the group are involved in the development of the task)
+Then, we kept on  doing the calendary and stablishing the weeks of each itarations regarding the disponibility of the members and the final date. We took into account the final date also.
+After this, we did a Gannt diagram representing the superposition of each of the iterations with the hours of each one of the RADIT phases.
+Each one of the couples are going to repart the hours of work in the way that suits them best each week, according with the organization stablished before.
+Also, we decided to stablish saturdays as the day of the team meeting to get us up to date.
+
+Members who attended the meeting: 
    * María Blanco González - Mohíno
    * Mario Martin Alonso
    * Adrián Ruiz Esteban
