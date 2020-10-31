@@ -35,7 +35,7 @@ Members who attended the meeting:
    * María Jesús Dueñas Recuero
 
 ## DATE: 31/10/2020  2h 30min
-__Forth meeting:__
+ __Fourth meeting:__
 In this reunion we wanted to finish all the planification part, so we started with the iterations using excel so we could have a more visual reference. 
 We decided to stablish different ways to organise the work because, at this point, we haven't had clear anything about the implication of one of the participats of the group. The one we're going to apply by now is to work in couples and be rotating,and the other one is including a group of 3 people (In case all the participants of the group are involved in the development of the task)
 Then, we kept on  doing the calendary and stablishing the weeks of each itarations regarding the disponibility of the members and the final date. We took into account the final date also.
