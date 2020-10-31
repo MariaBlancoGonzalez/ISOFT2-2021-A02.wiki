@@ -46,7 +46,6 @@ Also, we decided to stablish saturdays as the day of the team meeting to get us 
 Notes:
 María didn't agree the way the costs where approached, she though that the cost must be distributed depending on each RADIT phase, not generally depending on each iteration as we've done. So this may be consulted later. 
 
- que haber un coste por hora pero en las fases raddit
 Members who attended the meeting: 
    * María Blanco González - Mohíno
    * Mario Martin Alonso
