@@ -15,12 +15,12 @@ Hours per group member worked:
 
 |Workmate|hours
 |  ------------- | ------------- |
-| Adrián | 24,5 |
-| María Jesús | 23 |
-| Mario | 24 |
-| María | 24,25 |
-| Gökay | 21,75|
-| Celia | 25,75 |
+| Adrián Ruiz Esteban (Adri) | 24,5 |
+| María Jesús Dueñas Recuero (MJ) | 23 |
+| Mario Martín Alonso| 24 |
+| María Blanco González-Mohino| 24,25 |
+| Gökay Iseri| 21,75|
+| Celia Díaz Fernández | 25,75 |
 
 
 
