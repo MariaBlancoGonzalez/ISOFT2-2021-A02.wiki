@@ -67,7 +67,6 @@ Members who attended the meeting:
 
 ## DATE: 14/11/2020  30 min 
  __Sixth meeting:__
-
 We've been talking about the advances of the week, also the issues founded during the process of each one of the couples and how were them solved.
 
 Members who attended the meeting: 
