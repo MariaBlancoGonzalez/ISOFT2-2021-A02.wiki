@@ -1,4 +1,4 @@
-Distribution of iteractions by priority, hours and R.A.D.I.T:
+Distribution of iterations by priority, hours and R.A.D.I.T:
 
 | Requirements | CDU | Name | Iteration | Priority | R | A | D | I | T | H/It | Cost |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
