@@ -55,7 +55,7 @@ Members who attended the meeting:
 
 ## DATE: 7/11/2020  2h 
  __Fifth meeting:__
-we meet to rethink the planning, so that each one makes a step of the R.A.D.I.T. in each phase of the project. With this new planning we will be able to carry out different phases at the same time. In addition, we had to rethink the groups made for the rotations because in the end we are six colleagues. If everything goes as planned tomorrow November 8th we will start with the requirements, analysis and design phases and iterations 1 and 2.
+We met to rethink the planning, so that each one makes a step of the R.A.D.I.T. in each phase of the project. With this new planning we will be able to carry out different phases at the same time. In addition, we had to rethink the groups made for the rotations because in the end we are six colleagues. If everything goes as planned tomorrow November 8th we will start with the requirements, analysis and design phases and iterations 1 and 2.
 
 Members who attended the meeting: 
    * María Blanco González - Mohíno
@@ -63,4 +63,16 @@ Members who attended the meeting:
    * Adrián Ruiz Esteban
    * Celia Diaz Fernández
    * Gökay Iseri 
+   * María Jesús Dueñas Recuero
+
+## DATE: 14/11/2020  30 min 
+ __Sixth meeting:__
+
+We've been talking about the advances of the week, also the issues founded during the process of each one of the couples and how were them solved.
+
+Members who attended the meeting: 
+   * María Blanco González - Mohíno
+   * Mario Martín Alonso
+   * Adrián Ruiz Esteban
+   * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
