@@ -75,3 +75,15 @@ Members who attended the meeting:
    * Adrián Ruiz Esteban
    * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
+
+
+## DATE: 19/11/2020  1h 25min 
+ __Seventh meeting:__
+We've been thinking tha we need some way to the system to differenciate which worker is accessing to it everytime. We changed a part of the general CDU, and then we started thinking about the implementation of the iterations 1 and 2, which according to the organization was going to be done this week, but we have some doubts so depending on it, maybe we change part of the organization, starting to do the requirements, analysis and maybe design of the 3rd and 4th iteration next week instead.
+
+Members who attended the meeting: 
+   * María Blanco González - Mohíno
+   * Mario Martín Alonso
+   * Adrián Ruiz Esteban
+   * Celia Díaz Fernández
+   * María Jesús Dueñas Recuero
