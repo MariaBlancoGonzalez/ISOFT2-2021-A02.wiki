@@ -3,7 +3,7 @@ Realized by Adrián Ruiz Esteban and María Jesús Dueñas Recuero,the requireme
 
 1. Login
 
-2.Booking  tables
+2. Booking  tables
 
 3. Change states of the tables.
 
