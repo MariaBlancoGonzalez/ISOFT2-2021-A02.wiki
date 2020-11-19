@@ -2,6 +2,7 @@
 Realized by Adrián Ruiz Esteban and María Jesús Dueñas Recuero,the requirements for this part of the project  are:
 
 1. Login
+
 2.Booking  tables
 3. Change states of the tables.
 4. Cancels the booking
