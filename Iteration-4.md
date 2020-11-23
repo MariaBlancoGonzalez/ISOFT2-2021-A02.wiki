@@ -1,11 +1,11 @@
-# Requirements [21st November 2020]
+# REQUIREMENTS [21st November 2020]
 Mario and I started the requirements analysis of this iteration on November 21st and it was finished the same day. In this iteration we found the requirements of:
 
-# Analyst [21st November 2020]
+# ANALYSIS [21st November 2020]
 Mario and I started the analysis after seeing the requirements of the iteration the same day. 
 
-# Design
+# DESIGN
 
-# Implementation
+# IMPLEMENTATION
 
-# Testing
+# TESTING
