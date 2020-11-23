@@ -87,3 +87,15 @@ Members who attended the meeting:
    * Adrián Ruiz Esteban
    * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
+
+## DATE: 24/11/2020  ESTABLECER 
+ __Eighth meeting:__
+In this meeting basically we've doing the merge of the designing part of the iterations 1 and 2.
+
+Members who attended the meeting:
+   * María Blanco González - Mohíno
+   * Mario Martín Alonso
+   * Adrián Ruiz Esteban
+   * Celia Díaz Fernández
+   * María Jesús Dueñas Recuero
+ 
