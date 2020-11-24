@@ -1,5 +1,5 @@
 ## REQUIREMENTS
-
+Adrián Ruíz Esteban and Celia Díaz Fernández started the requirements of the Iteration 3. The requirements we found were 
 ## ANALYSIS
 
 ## DESIGN [21st November 2020 - 29th November 2020]
