@@ -4,6 +4,17 @@ Celia Díaz Fernández and Mario Martín Alonso started the requirement phase on
 ## ANALYSIS [8th November 2020 - 8th November 2020]
 Mario Martín Alonso and Celia Díaz Fernández started and finished the analysis phase on November 8th from the results previously implemented by us.
 
+### Flow events image:
+
+ **Sequence states of tables**
+![](https://drive.google.com/file/d/1i9gxubf7QtdWv6IDK51HN4qJkiVw3z57/view?usp=sharing)
+
+ **Notify**
+![](https://drive.google.com/file/d/1ibg0wsVWuKJHCD-5KeOKgwMGdFOgwQ-d/view?usp=sharing)
+
+ **Write user's order**
+![](https://drive.google.com/file/d/1oOSqgcfWu3u9tX2VZ7OvhbBLH64QXRWO/view?usp=sharing)
+
 ## DESIGN [8th November 2020 - 15th November 2020]
 Adrián Ruiz Esteban  and María Jesús Dueñas Recuero started the class diagram on November 8th, establishing the main classes for the development of the diagram. Throughout the week we continued with the development of this diagram, as well as, the sequence diagrams. On Sunday the 15th we have delivered the design part of this iteration.  
 
