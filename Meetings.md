@@ -88,9 +88,22 @@ Members who attended the meeting:
    * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
 
-## DATE: 24/11/2020  ESTABLECER 
+## DATE: 24/11/2020 2h
  __Eighth meeting:__
 In this meeting basically we've doing the merge of the designing part of the iterations 1 and 2.
+
+Members who attended the meeting:
+   * María Blanco González - Mohíno
+   * Mario Martín Alonso
+   * Adrián Ruiz Esteban
+   * Celia Díaz Fernández
+   * María Jesús Dueñas Recuero
+
+
+## DATE: 28/11/2020 1h30min
+__Nineth meeting:__
+Given the numerous conflicts and doubts between the design of iteration 1 and iteration 2 we have made this Meeting. There were some parts of the design that were well thought out but unfinished so we have decided to bring the last changes to be able to start implementing this week both iterations and to be able to start also the testing. In this way we try to follow the initial planning arriving to the delivery. 
+In addition we intend to create this weekend the database once all the uncertainties about them are clarified.
 
 Members who attended the meeting:
    * María Blanco González - Mohíno
