@@ -103,7 +103,7 @@ Members who attended the meeting:
 ## DATE: 28/11/2020 1h30min
 __Nineth meeting:__
 Given the numerous conflicts and doubts between the design of iteration 1 and iteration 2 we have made this Meeting. There were some parts of the design that were well thought out but unfinished so we have decided to bring the last changes to be able to start implementing this week both iterations and to be able to start also the testing. In this way we try to follow the initial planning arriving to the delivery. 
-In addition we intend to create this weekend the database once all the uncertainties about them are clarified.
+In addition we intend to create this Monday the database once all the uncertainties about them are clarified.
 
 Members who attended the meeting:
    * María Blanco González - Mohíno
