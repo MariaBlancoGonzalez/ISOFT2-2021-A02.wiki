@@ -1,4 +1,4 @@
-## REQUIREMENTS [8th November 2020 - 8th November 2020]
+## REQUIREMENTS [8th November 2020]
 Celia Díaz Fernández and Mario Martín Alonso started the requirement phase on November 8th, establishing the main requirements from the first iteration of our project. We were able to finish it on the same day, as well as implementing the analysis part.
 
 ## ANALYSIS [8th November 2020 - 8th November 2020]
@@ -19,7 +19,7 @@ Mario Martín Alonso and Celia Díaz Fernández started and finished the analysi
  https://drive.google.com/file/d/18mfJvqR72R-C87F4QcJFkz5REnP4PwXV/view?usp=sharing
  
 
-## DESIGN [8th November 2020 - 15th November 2020]
+## DESIGN [8th November 2020]
 Adrián Ruiz Esteban  and María Jesús Dueñas Recuero started the class diagram on November 8th, establishing the main classes for the development of the diagram. Throughout the week we continued with the development of this diagram, as well as, the sequence diagrams. On Sunday the 15th we have delivered the design part of this iteration.  
 
 
