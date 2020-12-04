@@ -1,7 +1,7 @@
 ## REQUIREMENTS [8th November 2020]
 Celia Díaz Fernández and Mario Martín Alonso started the requirement phase on November 8th, establishing the main requirements from the first iteration of our project. We were able to finish it on the same day, as well as implementing the analysis part.
 
-## ANALYSIS [8th November 2020 - 8th November 2020]
+## ANALYSIS [8th November 2020]
 Mario Martín Alonso and Celia Díaz Fernández started and finished the analysis phase on November 8th from the results previously implemented by us.
 
 ### Flow events image:
