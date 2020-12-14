@@ -26,4 +26,5 @@ The designing part of this iteration was developed by Maria Blanco and Celia Dí
 
 ## IMPLEMENTATION
 
-## TESTING
+## TESTING [12th December 2020 - 13th December 2020]
+After the implementation we started Celia Diaz and María Jesús Dueñas testing the iteration. Both the dependency classes that were in place at the time and the iteration classes related to the reservation of the table.
