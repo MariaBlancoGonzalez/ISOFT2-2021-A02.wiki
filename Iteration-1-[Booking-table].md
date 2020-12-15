@@ -34,7 +34,9 @@ Adrian found a way to implement the counter without needing the counter class, s
 
 We finished the design part on November 28th with a total of 6 hours. After this, we had to do some changes, ending with a total of 10 hours of design.
 
-### Class diagram image: https: //drive.google.com/file/d/1bdNAxPFC0e_DEweWH35NbRiE-UIxL366/view?usp=sharing
+### Class diagram image:
+
+![](https://drive.google.com/drive/u/1/folders/19cqYx3Bde4cY00JpEHipYFjLvEBMdpfI)
 
 ## IMPLEMENTATION [15th November - 11th December]
 The implementation of this iteration has being carried out by Mario and Adrian. We had to start this implementation the week of 16th to 22nd of November but the issue was uploaded the day before [15th November]. Finnally because of the delay on the design part of the iteration we started 22 of November but we had to delay the work due to some doubts with maven. Finnally 13 days later we finnally started the implementation. We were implementing during 5 days with a total of 7 hours. 2 days later we had a meeting with Ismael and we understood some doubts so we had to change some things about the implementation and we did it finishing the implementation in 2 hours more when it was planned to finish it in 4 hours.
