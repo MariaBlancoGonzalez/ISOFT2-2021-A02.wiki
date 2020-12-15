@@ -41,8 +41,11 @@ We finished the design part on November 28th with a total of 6 hours. After this
 ### Links to different sequential diagrams:
 
 [Login_SequenceDiagram](https://drive.google.com/file/d/1qBBCvAVQh3TYDmMhG14g0emZsoFKFByp/view?usp=sharing)
+
 [BookTable_SequenceDiag.](https://drive.google.com/file/d/1ppfK9wYB50WzZiFiH7KQ-UDBRfgL5fi4/view?usp=sharing)
+
 [SetWaiter_SequenceDiagram](https://drive.google.com/file/d/1MHCu76NwbJcFum_GDiFB1ODSxklYFCil/view?usp=sharing)
+
 [Sequence_state_table](https://drive.google.com/file/d/158DRQ4lukSqqk1eLZcUGeD9JRyWPiBpO/view?usp=sharing)
 
 ## IMPLEMENTATION [15th November - 11th December]
