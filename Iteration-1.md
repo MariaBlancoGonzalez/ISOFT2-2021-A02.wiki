@@ -24,8 +24,8 @@ For the analysis we have made the use case for the reservation of the tables and
 The designing part of this iteration was developed by Maria Blanco and Celia Díaz. Basically it's composed by the classes we extracted of the "Table booking" general use case of the project. 
 ### Class diagram image: https://drive.google.com/file/d/1bdNAxPFC0e_DEweWH35NbRiE-UIxL366/view?usp=sharing
 
-## IMPLEMENTATION
-The implementation of this iteration has being carried out by Mario and Adrian. We had to start this implementation the week of 16th to 22nd of November. Finnally because of the delay on the design part of the iteration we started 22 of November but we had to delay the work due to some doubts with maven. Finnally 13 days later we finnally started the implementation. We were implementing during 5 days with a total of 7 hours. 2 days later we had a meeting with Ismael and we understood some doubts so we had to change some things about the implementation and we did it finishing the implementation in 2 hours more when it was planned to finish it in 4 hours.
+## IMPLEMENTATION[15th November - 11th December]
+The implementation of this iteration has being carried out by Mario and Adrian. We had to start this implementation the week of 16th to 22nd of November but the issue was uploaded the day before [15th November]. Finnally because of the delay on the design part of the iteration we started 22 of November but we had to delay the work due to some doubts with maven. Finnally 13 days later we finnally started the implementation. We were implementing during 5 days with a total of 7 hours. 2 days later we had a meeting with Ismael and we understood some doubts so we had to change some things about the implementation and we did it finishing the implementation in 2 hours more when it was planned to finish it in 4 hours.
 
 ## TESTING [12th December 2020 - 13th December 2020]
 After the implementation we started Celia Diaz and María Jesús Dueñas testing the iteration. Both the dependency classes that were in place at the time and the iteration classes related to the reservation of the table.
