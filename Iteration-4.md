@@ -10,11 +10,11 @@ Design is being developed by Celia Diaz Fernandez & Maria Blanco Gonzalez-Mohino
 We started before our partners had finished the testing part of iteration 2 as we were free and could advance with the work.
 It took us two hours to do it, as we expected.
 
-## Class diagram as image:
+### Class diagram as image:
 
-![image](https://drive.google.com/uc?export=view&id=1jMU9dSJBZvr-knzy17okZLZlALdwr_n7)
+![](https://drive.google.com/uc?export=view&id=1jMU9dSJBZvr-knzy17okZLZlALdwr_n7)
 
-## Link to the new sequence diagram as image: 
+### Link to the new sequence diagram as image: 
 
 [Realise_Release](https://drive.google.com/file/d/1DrrfrzTa9X43lmLCO22pnzhUi3zQGesS/view?usp=sharing)
 
