@@ -31,7 +31,7 @@ We realise that some names of variables different from each other so we make som
 
 Adrian found a way to implement the counter without needing the counter class, so we changed it.
 
-We finished the design part on November 28th with a total hours of 6.
+We finished the design part on November 28th with a total of 6 hours. After this, we had to do some changes, ending with a total of 10 hours of design.
 
 ### Class diagram image: https: //drive.google.com/file/d/1bdNAxPFC0e_DEweWH35NbRiE-UIxL366/view?usp=sharing
 
