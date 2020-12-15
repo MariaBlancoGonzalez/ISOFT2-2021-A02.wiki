@@ -38,6 +38,13 @@ We finished the design part on November 28th with a total of 6 hours. After this
 
 ![](https://drive.google.com/uc?export=view&id=1CU_sny1tyugmyDm5dcib8_18SLl0HIPG)
 
+### Links to different sequential diagrams:
+
+[Login_SequenceDiagram](https://drive.google.com/file/d/1qBBCvAVQh3TYDmMhG14g0emZsoFKFByp/view?usp=sharing)
+[BookTable_SequenceDiag.](https://drive.google.com/file/d/1ppfK9wYB50WzZiFiH7KQ-UDBRfgL5fi4/view?usp=sharing)
+[SetWaiter_SequenceDiagram](https://drive.google.com/file/d/1MHCu76NwbJcFum_GDiFB1ODSxklYFCil/view?usp=sharing)
+[Sequence_state_table](https://drive.google.com/file/d/158DRQ4lukSqqk1eLZcUGeD9JRyWPiBpO/view?usp=sharing)
+
 ## IMPLEMENTATION [15th November - 11th December]
 The implementation of this iteration has being carried out by Mario and Adrian. We had to start this implementation the week of 16th to 22nd of November but the issue was uploaded the day before [15th November]. Finnally because of the delay on the design part of the iteration we started 22 of November but we had to delay the work due to some doubts with maven. Finnally 13 days later we finnally started the implementation. We were implementing during 5 days with a total of 7 hours. 2 days later we had a meeting with Ismael and we understood some doubts so we had to change some things about the implementation and we did it finishing the implementation in 2 hours more when it was planned to finish it in 4 hours.
 
