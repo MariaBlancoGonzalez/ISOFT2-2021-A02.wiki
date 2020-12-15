@@ -1,4 +1,5 @@
-Distribution of iterations by priority, hours and R.A.D.I.T:
+To start the project we started with the project planning. Our idea was to divide the phases within and each iteration by pairs, because of the oddity of the group we tried to rotate the members of the group. In this way we try that the group that designs does not implement and the group that implements does not design. 
+So here we will show the distribution of iterations by priority, hours and R.A.D.I.T:
 
 | Requirements | CDU | Name | Iteration | Priority | R | A | D | I | T | H/It | Cost |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
