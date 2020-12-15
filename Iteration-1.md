@@ -1,5 +1,5 @@
 ## REQUIREMENTS [8th November 2020]
-Realized by Adrián Ruiz Esteban and María Jesús Dueñas Recuero,the requirements for this part of the project  are:
+Realized by @AdrianRuiz6 and María Jesús Dueñas Recuero,the requirements for this part of the project  are:
 
 1. Login
 
