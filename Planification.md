@@ -24,7 +24,8 @@ Hours per group member worked:
 | Celia Díaz Fernández | 25,75 |
 
 In order to know approximately the parallelization and development of tasks we have made the following Gantt chart:
-![](https://drive.google.com/file/d/1xqVSy7neN7dQSbgDmzOItycASZhYAW4h/view?usp=sharing =<FILE_ID>/view?usp=sharing)
+https://drive.google.com/file/d/<FILE_ID>view?usp=sharing
+
 In the following link you will be able to better appreciate the planning as well as the distribution of the iterations and R.A.D.I.T in the Calendar section:
 
 [https://docs.google.com/spreadsheets/d/1W4nt9EdC_UHJPxuFtiKkDc3trs111M7co8gYHDcGfo0/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1W4nt9EdC_UHJPxuFtiKkDc3trs111M7co8gYHDcGfo0/edit?usp=sharing)
