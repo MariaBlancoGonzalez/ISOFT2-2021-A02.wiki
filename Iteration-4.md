@@ -4,7 +4,7 @@ Mario and I started the requirements analysis of this iteration on November 21st
 ## ANALYSIS [21st November 2020]
 Mario and I started the analysis after seeing the requirements of the iteration the same day. 
 
-## DESIGN
+## DESIGN [14th September 2020]
 Design is being developed by Celia Diaz Fernandez & Maria Blanco Gonzalez-Mohino
 
 We started before our partners had finished the testing part of iteration 2 as we were free and could advance with the work.
