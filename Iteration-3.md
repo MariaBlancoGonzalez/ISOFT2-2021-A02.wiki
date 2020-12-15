@@ -10,7 +10,7 @@ The analysis part has been also done by Adrian Ruíz Esteban and Celia Díaz Fer
 ### Use case diagram: 
 ![https://drive.google.com/file/d/17N8Qh59f8H0u_mRpzQySMn8wY1V8oSyk/view?usp=sharing](https://drive.google.com/file/d/17N8Qh59f8H0u_mRpzQySMn8wY1V8oSyk/view?usp=sharing)
 
-## DESIGN [21st November 2020 - ]
+## DESIGN [21st November 2020 - 14th Decemeber 2020 ]
 Mario Martín Alonso and María Jesús Dueñas Recuero started the class diagram on November 21st, establishing the main classes for the development of the diagram. Throughout the week the project will continue with the development of the implementation of iteration 1 and 2. 
 In the following week we will cotinue with the design of this iteration.
 
