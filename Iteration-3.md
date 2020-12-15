@@ -13,6 +13,15 @@ The analysis part has been also done by Adrian Ruíz Esteban and Celia Díaz Fer
 ## DESIGN [21st November 2020 - ]
 Mario Martín Alonso and María Jesús Dueñas Recuero started the class diagram on November 21st, establishing the main classes for the development of the diagram. Throughout the week the project will continue with the development of the implementation of iteration 1 and 2. 
 In the following week we will cotinue with the design of this iteration.
+
+We had to stop the development of this part after solving the problems of doubts and setbacks of the previous iterations. 
+
+At the end we continued with the development of the design on December 12, 2020 , we finished the class diagrams.
+
+On 13th December we had to redesign the class diagram and after this change we started thinking about how to develop the sequence diagram.
+
+On the 14th December we finished developing the idea of the sequence diagrams and got the iteration ready for implementation
+
 ## IMPLEMENTATION
 
 ## TESTING
