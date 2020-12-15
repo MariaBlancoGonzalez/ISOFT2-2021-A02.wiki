@@ -1,5 +1,5 @@
 ## REQUIREMENTS [8th November 2020]
-Realized by @AdrianRuiz6 and María Jesús Dueñas Recuero,the requirements for this part of the project  are:
+Realized by Adrián Ruiz Esteban and María Jesús Dueñas Recuero, the requirements for this part of the project  are:
 
 1. Login
 
@@ -8,6 +8,7 @@ Realized by @AdrianRuiz6 and María Jesús Dueñas Recuero,the requirements for 
 3. Change states of the tables.
 
 4. Cancels the booking
+![](https://drive.google.com/file/d/1s72pP-ZjE9uSC_Kt3pIbPeYuV3apNynX/view?usp=sharing)
 
 ## ANALYSIS [8th November 2020]
 For the analysis we have made the use case for the reservation of the tables and for the change of their status. In turn we have made the flow of events within each use case where it explains the behavior of this. It was realized by Adrián Ruiz esteban and María Jesús Dueñas too.
