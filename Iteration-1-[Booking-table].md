@@ -36,7 +36,7 @@ We finished the design part on November 28th with a total of 6 hours. After this
 
 ### Class diagram image:
 
-![Class diagram image](https://drive.google.com/uc?export=view&id=1CU_sny1tyugmyDm5dcib8_18SLl0HIPG/view?usp=sharing)
+![image](https://drive.google.com/uc?export=view&id=1913oZeBZPBNiUuk8gu3ZSbLBA2l_VQtG)
 
 ## IMPLEMENTATION [15th November - 11th December]
 The implementation of this iteration has being carried out by Mario and Adrian. We had to start this implementation the week of 16th to 22nd of November but the issue was uploaded the day before [15th November]. Finnally because of the delay on the design part of the iteration we started 22 of November but we had to delay the work due to some doubts with maven. Finnally 13 days later we finnally started the implementation. We were implementing during 5 days with a total of 7 hours. 2 days later we had a meeting with Ismael and we understood some doubts so we had to change some things about the implementation and we did it finishing the implementation in 2 hours more when it was planned to finish it in 4 hours.
