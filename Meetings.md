@@ -112,7 +112,7 @@ Members who attended the meeting:
    * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
 
-## DATE: 28/11/2020 1h30min
+## DATE: 15/12/2020 1h30min
 __Tenth meeting:__
 
 In this meeting we performed the "merge" operation, to do so we had a problem with the VisualParadigm so we had a meeting with Ismael, and we decided to delete the VisualParadigm files of the branches and moving it to the wiki, there we'll be updating each file in the corresponding iterations and giving an explanation about what did we've change or added on it.
