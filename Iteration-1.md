@@ -20,9 +20,20 @@ For the analysis we have made the use case for the reservation of the tables and
 
 ### Use case diagram image = https://drive.google.com/file/d/1C_FLozhFCK8Cf2aRGET9JkpQUgmn7l4o/view?usp=sharing
 
-## DESIGN[8th NOV 2020]
-The designing part of this iteration was developed by Maria Blanco and Celia Díaz. Basically it's composed by the classes we extracted of the "Table booking" general use case of the project. 
-### Class diagram image: https://drive.google.com/file/d/1bdNAxPFC0e_DEweWH35NbRiE-UIxL366/view?usp=sharing
+## DESIGN[8th NOV 2020 - 28th NOV 2020]
+The designing part of this iteration was developed by Maria Blanco and Celia Díaz. Basically it's composed by the classes we extracted of the "Table booking" general use case of the project.
+
+The first time we changed the class diagram was to add a JFrame to access the application.
+
+We had some problems, first we had problems with the class diagram as we put a class that was not needed, after a series of meetings we had some design changes as we did not know 100% the resources available to implement the counter.
+
+We realise that some names of variables different from each other so we make some changes for making sure that all the methods where written the same way in the class diagram and in the second diagram so it wouldn't create problems later on
+
+Adrian found a way to implement the counter without needing the counter class, so we changed it.
+
+We finished the design part on November 28th with a total hours of 6.
+
+### Class diagram image: https: //drive.google.com/file/d/1bdNAxPFC0e_DEweWH35NbRiE-UIxL366/view?usp=sharing
 
 ## IMPLEMENTATION[15th November - 11th December]
 The implementation of this iteration has being carried out by Mario and Adrian. We had to start this implementation the week of 16th to 22nd of November but the issue was uploaded the day before [15th November]. Finnally because of the delay on the design part of the iteration we started 22 of November but we had to delay the work due to some doubts with maven. Finnally 13 days later we finnally started the implementation. We were implementing during 5 days with a total of 7 hours. 2 days later we had a meeting with Ismael and we understood some doubts so we had to change some things about the implementation and we did it finishing the implementation in 2 hours more when it was planned to finish it in 4 hours.
