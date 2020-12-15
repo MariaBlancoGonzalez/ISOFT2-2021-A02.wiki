@@ -5,6 +5,11 @@ Mario and I started the requirements analysis of this iteration on November 21st
 Mario and I started the analysis after seeing the requirements of the iteration the same day. 
 
 ## DESIGN
+Design is being developed by Celia Diaz Fernandez & Maria Blanco Gonzalez-Mohino
+
+We started before our partners had finished the testing part of iteration 2 as we were free and could advance with the work.
+It took us two hours to do it, as we expected.
+
 
 ## IMPLEMENTATION
 
