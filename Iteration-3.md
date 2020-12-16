@@ -22,6 +22,7 @@ On 13th December we had to redesign the class diagram and after this change we s
 
 On the 14th December we finished developing the idea of the sequence diagrams and got the iteration ready for implementation
 
-## IMPLEMENTATION
+## IMPLEMENTATION [16th December 2020 - 16th December 2020]
+María Blanco González-Mohíno and Celia Díaz Fernández started the implemention, they thought that the development of the iteration would take longer as in the planification says 3'25 hours but at the end it took us 1 hour.
 
 ## TESTING
