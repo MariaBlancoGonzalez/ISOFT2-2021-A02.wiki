@@ -25,4 +25,7 @@ On the 14th December we finished developing the idea of the sequence diagrams an
 ## IMPLEMENTATION [16th December 2020 - 16th December 2020]
 María Blanco González-Mohíno and Celia Díaz Fernández started the implemention, they thought that the development of the iteration would take longer as in the planification says 3'25 hours but at the end it took us 1 hour.
 
+Important change: 
+We moved the class "Control_order" from the module making_orders to the dependencies module because it is use in different iterations.
+
 ## TESTING
