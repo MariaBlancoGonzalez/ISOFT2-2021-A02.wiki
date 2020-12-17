@@ -116,7 +116,14 @@ Members who attended the meeting:
 __Tenth meeting:__
 
 In this meeting we performed the "merge" operation, to do so we had a problem with the VisualParadigm so we had a meeting with Ismael, and we decided to delete the VisualParadigm files of the branches and moving it to the wiki, there we'll be updating each file in the corresponding iterations and giving an explanation about what did we've change or added on it.
+Regarding those changes, when deleting the VisualParadigm files some of our commits desapeared.
 Appart from that we performed the merge operation of iteration 1 and 2 after all.
+
+## DATE: 17/12/2020 Hemos empezado a las 11:30
+__Eleventh meeting:__
+
+This is our las meeting. We've found a problem regarding the planification we did counting on one more person, so he had the problem that the same person did implementation and testing. Regarding to that we had to perform a little change on the planification.
+
 
 Members who attended the meeting:
    * María Blanco González - Mohíno
