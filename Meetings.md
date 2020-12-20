@@ -119,7 +119,7 @@ In this meeting we performed the "merge" operation, to do so we had a problem wi
 Regarding those changes, when deleting the VisualParadigm files some of our commits desapeared.
 Appart from that we performed the merge operation of iteration 1 and 2 after all.
 
-## DATE: 17/12/2020 Hemos empezado a las 11:30
+## DATE: 17/12/2020 [3 HOURS]
 __Eleventh meeting:__
 
 This is our las meeting. We've found a problem regarding the planification we did counting on one more person, so he had the problem that the same person did implementation and testing. Regarding to that we had to perform a little change on the planification.
