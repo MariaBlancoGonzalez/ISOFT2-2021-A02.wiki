@@ -134,6 +134,8 @@ Members who attended the meeting:
 
 ## DATE: 22/12/2020 [More than 4 hours]
 
+__Twelfth meeting:__
+
 On this meeting we've been trying to make the merge work but we ended up having more problems than we though because when the merge was done it had some files it didn't made sense to be there. 
 
 Members who attended the meeting:
