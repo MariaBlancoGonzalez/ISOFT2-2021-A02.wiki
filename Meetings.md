@@ -131,3 +131,14 @@ Members who attended the meeting:
    * Adrián Ruiz Esteban
    * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
+
+## DATE: 22/12/2020 [More than 4 hours]
+
+On this meeting we've been trying to make the merge work but we ended up having more problems than we though because when the merge was done it had some files it didn't made sense to be there. 
+
+Members who attended the meeting:
+   * María Blanco González - Mohíno
+   * Mario Martín Alonso
+   * Adrián Ruiz Esteban
+   * Celia Díaz Fernández
+   * María Jesús Dueñas Recuero
