@@ -137,6 +137,7 @@ Members who attended the meeting:
 __Twelfth meeting:__
 
 On this meeting we've been trying to make the merge work but we ended up having more problems than we though because when the merge was done it had some files it didn't made sense to be there. 
+We ended up realising that maybe the problem was to do the merge from a Linux Operating System, so we tried to do the merge from a Windows Operating System.
 
 Members who attended the meeting:
    * María Blanco González - Mohíno
