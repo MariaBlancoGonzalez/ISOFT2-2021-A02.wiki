@@ -145,3 +145,14 @@ Members who attended the meeting:
    * Adrián Ruiz Esteban
    * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
+
+## DATE: 23/12/2020 [ ]
+
+__Thirteenth meeting:__
+
+Members who attended the meeting:
+   * María Blanco González - Mohíno
+   * Mario Martín Alonso
+   * Adrián Ruiz Esteban
+   * Celia Díaz Fernández
+   * María Jesús Dueñas Recuero
