@@ -25,17 +25,22 @@ You should access with some of the following data:
 
 Depending on which user you log in with, you will appear in the interface of :
  * Book a table: if you access as a room head
+
  ![bookingtable](https://user-images.githubusercontent.com/72667996/102995954-6cb5f200-4522-11eb-84cc-6ae31852bb82.png)
- 
  
  
  * Making  the order: if you access as waiter 
  
  ![MAKINGORDERS](https://user-images.githubusercontent.com/72667996/102996499-8572d780-4523-11eb-9b43-efbf5729e23f.png)
 
- 
- 
+Some clarifications:
+* If we are in making orders in the "asking" state we will not make any order
+
+* In any part of the interface, if we set the table free, it will be removed.
+
+* When you print the receipt it goes through waiting, in preparation and free and then it is removed
  
 
 And without access like no other user we can access the statistics
+
  ![estadisticas](https://user-images.githubusercontent.com/72667996/102995998-85260c80-4522-11eb-8479-013cc3b0c851.png)
