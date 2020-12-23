@@ -132,7 +132,7 @@ Members who attended the meeting:
    * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
 
-## DATE: 22/12/2020 [More than 4 hours]
+## DATE: 22/12/2020 [12 hours]
 
 __Twelfth meeting:__
 
