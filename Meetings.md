@@ -146,9 +146,11 @@ Members who attended the meeting:
    * Celia Díaz Fernández
    * María Jesús Dueñas Recuero
 
-## DATE: 23/12/2020 [ ]
+## DATE: 23/12/2020 [3 hours]
 
 __Thirteenth meeting:__
+
+Today we've ended up the integration phase, the meeting lasted a few hours, but in total we've been about 3 days trying to make the merge work, and also fixing some little bugs at the end. 
 
 Members who attended the meeting:
    * María Blanco González - Mohíno
